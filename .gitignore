@@ -1,0 +1,16 @@
+/.idea
+/.vscode
+node_modules/
+vendor/
+*.log
+.env
+.DS_Store
+/assets/uploads/
+/public/assets/uploads/
+/public/uploads/
+/uploads/
+/.sass-cache
+*.sqlite
+composer.lock
+npm-debug.log
+phpunit.xml
